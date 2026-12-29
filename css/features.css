@@ -27,6 +27,7 @@
 
 .feature-text {
   font-size: 16px;
+  font-weight: 500;
   line-height: 1.5;
   letter-spacing: 0.02em;
 }
@@ -66,5 +67,9 @@
     font-size: 20px;
     font-weight: 500;
     line-height: 1.2;
+  }
+
+  .feature-text {
+    font-weight: 400;
   }
 }
